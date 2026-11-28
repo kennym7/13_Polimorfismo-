@@ -131,8 +131,8 @@ int main() {
         cout << "\n1. Ingresar cadenas" << endl;
         cout << "2. Concatenar (+)" << endl;
         cout << "3. Comparar (==, !=, <, >)" << endl;
-        cout << "4. Ver si estan vacias (!)" << endl;
-        cout << "5. Buscar letra ([])" << endl;
+        cout << "4. Ver si estan vacias " << endl;
+        cout << "5. Buscar letra " << endl;
         cout << "6. Longitud" << endl;
         cout << "7. Salir" << endl;
         cout << "Elige: ";
